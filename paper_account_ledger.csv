@@ -1,0 +1,3 @@
+﻿datetime,event,cash_before,cash_change,cash_after,code,action,amount,fee,note
+2026-06-28 00:23:00,INIT,0.0,22628.0,22628.0,,,0.0,0.0,初始化或兼容旧虚拟盘记录
+2026-06-28 00:23:00,TRADE,22628.0,6230.13,28858.13,000725,PAPER_SELL,6232.0,1.87,减仓

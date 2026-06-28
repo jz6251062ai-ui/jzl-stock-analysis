@@ -1,0 +1,14 @@
+streamlit>=1.50,<2.0
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+plotly>=5.18
+openpyxl>=3.1
+reportlab>=4.0
+openai>=1.40
+pyyaml>=6.0
+pydantic>=2.0
+# 可选数据接口；业务代码在未安装时会安全降级
+mootdx
+akshare
+pywencai

@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-06-28T04:01:32.017997",
+  "source_zip": "JZL证券分析.zip",
+  "included_files": 101,
+  "excluded_files": 919,
+  "included_uncompressed_mb": 0.852,
+  "excluded_uncompressed_mb": 1593.326,
+  "excluded_top_50": [
+    {
+      "path": "JZL证券分析/data/external/ashare.sqlite",
+      "size_mb": 1479.609
+    },
+    {
+      "path": "JZL证券分析/data/market_data.sqlite",
+      "size_mb": 67.738
+    },
+    {
+      "path": "JZL证券分析/ai_decision_log.csv",
+      "size_mb": 28.544
+    },
+    {
+      "path": "JZL证券分析/data/ai_auto_worker_log.csv",
+      "size_mb": 0.804
+    },
+    {
+      "path": "JZL证券分析/data/fund_flow_stock_cache.csv",
+      "size_mb": 0.632
+    },
+    {
+      "path": "JZL证券分析/logs/ashare_build.log",
+      "size_mb": 0.629
+    },
+    {
+      "path": "JZL证券分析/logs/data_provider.jsonl",
+      "size_mb": 0.425
+    },
+    {
+      "path": "JZL证券分析/__pycache__/app.cpython-311.pyc",
+      "size_mb": 0.107
+    },
+    {
+      "path": "JZL证券分析/backup_codex_20260627_191601/__pycache__/app.cpython-311.pyc",
+      "size_mb": 0.102
+    },
+    {
+      "path": "JZL证券分析/exports/tasks/backtest_equity_20260628_021602_b743dc.csv",
+      "size_mb": 0.099
+    },
+    {
+      "path": "JZL证券分析/exports/tasks/backtest_equity_20260628_025511_91a361.csv",
+      "size_mb": 0.099
+    },
+    {
+      "path": "JZL证券分析/__pycache__/app.cpython-314.pyc",
+      "size_mb": 0.097
+    },
+    {
+      "path": "JZL证券分析/backup_codex_20260627_191601/__pycache__/app.cpython-314.pyc",
+      "size_mb": 0.093
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/ui_perf_统一工作台_20260627_174537/__pycache__/app.cpython-311.pyc",
+      "size_mb": 0.09
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_provider_20260627_171320/__pycache__/app.cpython-311.pyc",
+      "size_mb": 0.088
+    },
+    {
+      "path": "JZL证券分析/__pycache__/app.cpython-312.pyc",
+      "size_mb": 0.083
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/ui_perf_统一工作台_20260627_174537/__pycache__/app.cpython-314.pyc",
+      "size_mb": 0.082
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_provider_20260627_171320/__pycache__/app.cpython-314.pyc",
+      "size_mb": 0.08
+    },
+    {
+      "path": "JZL证券分析/__pycache__/ai_virtual_trader_page.cpython-311.pyc",
+      "size_mb": 0.073
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/ui_perf_统一工作台_20260627_174537/__pycache__/ai_virtual_trader_page.cpython-311.pyc",
+      "size_mb": 0.072
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase5_20260626_232550/__pycache__/ai_virtual_trader_page.cpython-311.pyc",
+      "size_mb": 0.071
+    },
+    {
+      "path": "JZL证券分析/__pycache__/ui_components.cpython-314.pyc",
+      "size_mb": 0.07
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase5_20260626_232550/__pycache__/app.cpython-311.pyc",
+      "size_mb": 0.069
+    },
+    {
+      "path": "JZL证券分析/__pycache__/ui_components.cpython-311.pyc",
+      "size_mb": 0.069
+    },
+    {
+      "path": "JZL证券分析/data_cache/all_a_spot_tencent.csv",
+      "size_mb": 0.067
+    },
+    {
+      "path": "JZL证券分析/backup_codex_20260627_191601/__pycache__/ui_components.cpython-314.pyc",
+      "size_mb": 0.066
+    },
+    {
+      "path": "JZL证券分析/backup_codex_20260627_191601/__pycache__/ui_components.cpython-311.pyc",
+      "size_mb": 0.066
+    },
+    {
+      "path": "JZL证券分析/__pycache__/ai_virtual_trader_page.cpython-314.pyc",
+      "size_mb": 0.066
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/ui_perf_统一工作台_20260627_174537/__pycache__/ai_virtual_trader_page.cpython-314.pyc",
+      "size_mb": 0.065
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase5_20260626_232550/__pycache__/ai_virtual_trader_page.cpython-314.pyc",
+      "size_mb": 0.064
+    },
+    {
+      "path": "JZL证券分析/__pycache__/stock_pool.cpython-311.pyc",
+      "size_mb": 0.064
+    },
+    {
+      "path": "JZL证券分析/backup_codex_ashare_20260627_233818/__pycache__/stock_pool.cpython-311.pyc",
+      "size_mb": 0.064
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase2_20260626_225731/__pycache__/ai_virtual_trader_page.cpython-311.pyc",
+      "size_mb": 0.063
+    },
+    {
+      "path": "JZL证券分析/data/fund_flow_sector_cache.csv",
+      "size_mb": 0.063
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase4_20260626_231152/__pycache__/ai_virtual_trader_page.cpython-311.pyc",
+      "size_mb": 0.063
+    },
+    {
+      "path": "JZL证券分析/__pycache__/ui_components.cpython-312.pyc",
+      "size_mb": 0.063
+    },
+    {
+      "path": "JZL证券分析/__pycache__/database_backtest_page.cpython-311.pyc",
+      "size_mb": 0.062
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase5_20260626_232550/__pycache__/app.cpython-314.pyc",
+      "size_mb": 0.062
+    },
+    {
+      "path": "JZL证券分析/__pycache__/stock_pool.cpython-314.pyc",
+      "size_mb": 0.061
+    },
+    {
+      "path": "JZL证券分析/__pycache__/ai_virtual_trader_page.cpython-312.pyc",
+      "size_mb": 0.058
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/ui_perf_统一工作台_20260627_174537/__pycache__/ui_components.cpython-311.pyc",
+      "size_mb": 0.058
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/ui_perf_统一工作台_20260627_174537/__pycache__/ui_components.cpython-314.pyc",
+      "size_mb": 0.058
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase2_20260626_225731/__pycache__/ai_virtual_trader_page.cpython-314.pyc",
+      "size_mb": 0.058
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase5_20260626_232550/__pycache__/ui_components.cpython-311.pyc",
+      "size_mb": 0.057
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase4_20260626_231152/__pycache__/ai_virtual_trader_page.cpython-314.pyc",
+      "size_mb": 0.057
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase5_20260626_232550/__pycache__/ui_components.cpython-314.pyc",
+      "size_mb": 0.057
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase4_20260626_231152/__pycache__/ui_components.cpython-311.pyc",
+      "size_mb": 0.057
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/legacy_旧版备份/legacy_旧备份_backup_codex_phase4_20260626_231152/__pycache__/ui_components.cpython-314.pyc",
+      "size_mb": 0.056
+    },
+    {
+      "path": "JZL证券分析/__pycache__/database_backtest_page.cpython-314.pyc",
+      "size_mb": 0.056
+    },
+    {
+      "path": "JZL证券分析/backups_历史备份/ui_perf_统一工作台_20260627_174537/__pycache__/database_backtest_page.cpython-311.pyc",
+      "size_mb": 0.055
+    }
+  ]
+}
